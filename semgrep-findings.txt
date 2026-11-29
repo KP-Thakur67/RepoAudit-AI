@@ -1,0 +1,137 @@
+﻿
+
+severity  : HIGH
+title     : Manually-created forms in django templates should specify a csrf_token to prevent CSRF attacks.
+ruleId    : python.django.security.django-no-csrf-token.django-no-csrf-token
+filePath  : src/main/resources/templates/pets/createOrUpdateVisitForm.html
+lineStart : 30
+
+severity  : HIGH
+title     : Manually-created forms in django templates should specify a csrf_token to prevent CSRF attacks.
+ruleId    : python.django.security.django-no-csrf-token.django-no-csrf-token
+filePath  : src/main/resources/templates/pets/createOrUpdatePetForm.html
+lineStart : 11
+
+severity  : HIGH
+title     : Manually-created forms in django templates should specify a csrf_token to prevent CSRF attacks.
+ruleId    : python.django.security.django-no-csrf-token.django-no-csrf-token
+filePath  : src/main/resources/templates/owners/createOrUpdateOwnerForm.html
+lineStart : 8
+
+severity  : CRITICAL
+title     : Spring Boot Actuator is fully enabled. This exposes sensitive endpoints such as /actuator/env, /actuator/logfile, /actuator/heapdump and others. 
+            Unless you have Spring Security enabled or another means to protect these endpoints, this functionality is available without authentication, 
+            causing a significant security risk.
+ruleId    : java.spring.security.audit.spring-actuator-fully-enabled.spring-actuator-fully-enabled
+filePath  : src/main/resources/application.properties
+lineStart : 21
+
+severity  : HIGH
+title     : In Kubernetes, each pod runs in its own isolated environment with its own set of security policies. However, certain container images may 
+            contain `setuid` or `setgid` binaries that could allow an attacker to perform privilege escalation and gain access to sensitive resources. To 
+            mitigate this risk, it's recommended to add a `securityContext` to the container in the pod, with the parameter `allowPrivilegeEscalation` set 
+            to `false`. This will prevent the container from running any privileged processes and limit the impact of any potential attacks. By adding a 
+            `securityContext` to your Kubernetes pod, you can help to ensure that your containerized applications are more secure and less vulnerable to 
+            privilege escalation attacks.
+ruleId    : yaml.kubernetes.security.allow-privilege-escalation-no-securitycontext.allow-privilege-escalation-no-securitycontext
+filePath  : k8s/petclinic.yml
+lineStart : 32
+
+severity  : MEDIUM
+title     : When running containers in Kubernetes, it's important to ensure that they  are properly secured to prevent privilege escalation attacks.  One 
+            potential vulnerability is when a container is allowed to run  applications as the root user, which could allow an attacker to gain  access to 
+            sensitive resources. To mitigate this risk, it's recommended to  add a `securityContext` to the container, with the parameter `runAsNonRoot`  
+            set to `true`. This will ensure that the container runs as a non-root user,  limiting the damage that could be caused by any potential attacks. 
+            By  adding a `securityContext` to the container in your Kubernetes pod, you can  help to ensure that your containerized applications are more 
+            secure and  less vulnerable to privilege escalation attacks.
+ruleId    : yaml.kubernetes.security.run-as-non-root.run-as-non-root
+filePath  : k8s/petclinic.yml
+lineStart : 30
+
+severity  : HIGH
+title     : In Kubernetes, each pod runs in its own isolated environment with its own set of security policies. However, certain container images may 
+            contain `setuid` or `setgid` binaries that could allow an attacker to perform privilege escalation and gain access to sensitive resources. To 
+            mitigate this risk, it's recommended to add a `securityContext` to the container in the pod, with the parameter `allowPrivilegeEscalation` set 
+            to `false`. This will prevent the container from running any privileged processes and limit the impact of any potential attacks. By adding a 
+            `securityContext` to your Kubernetes pod, you can help to ensure that your containerized applications are more secure and less vulnerable to 
+            privilege escalation attacks.
+ruleId    : yaml.kubernetes.security.allow-privilege-escalation-no-securitycontext.allow-privilege-escalation-no-securitycontext
+filePath  : k8s/db.yml
+lineStart : 45
+
+severity  : MEDIUM
+title     : When running containers in Kubernetes, it's important to ensure that they  are properly secured to prevent privilege escalation attacks.  One 
+            potential vulnerability is when a container is allowed to run  applications as the root user, which could allow an attacker to gain  access to 
+            sensitive resources. To mitigate this risk, it's recommended to  add a `securityContext` to the container, with the parameter `runAsNonRoot`  
+            set to `true`. This will ensure that the container runs as a non-root user,  limiting the damage that could be caused by any potential attacks. 
+            By  adding a `securityContext` to the container in your Kubernetes pod, you can  help to ensure that your containerized applications are more 
+            secure and  less vulnerable to privilege escalation attacks.
+ruleId    : yaml.kubernetes.security.run-as-non-root.run-as-non-root
+filePath  : k8s/db.yml
+lineStart : 42
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/maven-build.yml
+lineStart : 23
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/maven-build.yml
+lineStart : 21
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/gradle-build.yml
+lineStart : 29
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/gradle-build.yml
+lineStart : 23
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/gradle-build.yml
+lineStart : 21
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/deploy-and-test-cluster.yml
+lineStart : 21
+
+severity  : HIGH
+title     : GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling 
+            supply-chain attacks â as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA 
+            instead, e.g. `uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608`.
+ruleId    : yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+filePath  : .github/workflows/deploy-and-test-cluster.yml
+lineStart : 18
+
+severity  : HIGH
+title     : Avoid using sudo in Dockerfiles. Running processes as a non-root user can help  reduce the potential impact of configuration errors and security 
+            vulnerabilities.
+ruleId    : dockerfile.security.no-sudo-in-dockerfile.no-sudo-in-dockerfile
+filePath  : .devcontainer/Dockerfile
+lineStart : 10
+
+
+

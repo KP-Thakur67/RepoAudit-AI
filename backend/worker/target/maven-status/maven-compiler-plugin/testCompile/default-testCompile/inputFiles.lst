@@ -1,0 +1,10 @@
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\queue\ScanQueueConsumerTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\sandbox\DockerSandboxManagerTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\sandbox\ProcessBuilderDockerExecutorTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\sandbox\SleepProcess.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\scanner\documentation\DocumentationScannerTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\scanner\gitleaks\GitleaksScannerTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\scanner\osv\OsvScannerTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\scanner\ScannerFindingDeduplicatorTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\service\GitHubRepositoryServiceTest.java
+D:\repoaudit-ai\backend\worker\src\test\java\com\repoaudit\worker\service\ScanWorkerServiceTest.java

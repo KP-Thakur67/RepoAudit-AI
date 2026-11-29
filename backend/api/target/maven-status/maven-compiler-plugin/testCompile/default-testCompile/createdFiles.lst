@@ -1,0 +1,12 @@
+com\repoaudit\api\validator\GitHubUrlValidatorTest.class
+com\repoaudit\api\controller\HealthControllerTest.class
+com\repoaudit\api\service\HealthScoreServiceTest$ScanReportFixture.class
+com\repoaudit\api\RepoAuditApiApplicationTests.class
+com\repoaudit\api\queue\RedisScanQueueTest.class
+com\repoaudit\api\service\HealthScoreServiceTest.class
+com\repoaudit\api\controller\ScanControllerTest.class
+com\repoaudit\api\ai\remediation\RemediationRateLimiterTest.class
+com\repoaudit\api\ai\remediation\RemediationServiceTest.class
+com\repoaudit\api\config\CorsConfigTest.class
+com\repoaudit\api\ai\remediation\GeminiRemediationClientTest.class
+com\repoaudit\api\controller\FindingRemediationControllerTest.class

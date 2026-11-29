@@ -1,0 +1,16 @@
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\dto\ScanJobMessage.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\entity\Finding.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\entity\Repository.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\entity\Scan.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\entity\ScannerExecution.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\entity\User.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\enums\FindingCategory.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\enums\ScanStatus.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\enums\Severity.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\repository\FindingRepository.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\repository\RepositoryRepository.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\repository\ScannerExecutionRepository.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\repository\ScanRepository.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\repository\UserRepository.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\ScannerProperties.java
+D:\repoaudit-ai\backend\shared-domain\src\main\java\com\repoaudit\shared\util\FindingFingerprintGenerator.java

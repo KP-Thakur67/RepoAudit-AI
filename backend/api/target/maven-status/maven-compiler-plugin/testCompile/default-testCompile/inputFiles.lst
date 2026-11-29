@@ -1,0 +1,12 @@
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\ai\remediation\GeminiRemediationClientTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\ai\remediation\RemediationRateLimiterTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\ai\remediation\RemediationServiceTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\config\CorsConfigTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\controller\FindingRemediationControllerTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\controller\HealthControllerTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\controller\ScanControllerTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\queue\RedisScanQueueTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\RepoAuditApiApplicationTests.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\service\HealthScoreServiceTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\service\ScanServiceTest.java
+D:\repoaudit-ai\backend\api\src\test\java\com\repoaudit\api\validator\GithubUrlValidatorTest.java

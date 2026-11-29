@@ -1,0 +1,50 @@
+﻿server:
+  port: 8082
+
+spring:
+  application:
+    name: repoaudit-worker
+
+  flyway:
+    enabled: false
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/repoaudit}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:localhost}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      timeout: 5s
+
+repoaudit:
+  queue:
+    key: ${REPOAUDIT_QUEUE_KEY:repoaudit:scans:queue}
+    consumer-poll-interval-ms: ${REPOAUDIT_QUEUE_POLL_INTERVAL_MS:1000}
+
+  sandbox:
+    base-dir: ${REPOAUDIT_SANDBOX_BASE_DIR:/workspace}
+    host-base-dir: ${REPOAUDIT_SANDBOX_HOST_BASE_DIR:}
+    docker-network: ${REPOAUDIT_DOCKER_NETWORK:repoaudit-sandbox}
+    max-memory-mb: ${REPOAUDIT_SANDBOX_MAX_MEMORY_MB:1024}
+    max-cpu: ${REPOAUDIT_SANDBOX_MAX_CPU:1.0}
+    max-pids: ${REPOAUDIT_SANDBOX_MAX_PIDS:256}
+    default-timeout-seconds: ${REPOAUDIT_SANDBOX_TIMEOUT_SECONDS:300}
+    clone-depth: ${REPOAUDIT_CLONE_DEPTH:1}
+
+
+logging:
+  level:
+    root: INFO
+    com.repoaudit: INFO

@@ -1,0 +1,16 @@
+com\repoaudit\shared\dto\ScanJobMessage.class
+com\repoaudit\shared\repository\RepositoryRepository.class
+com\repoaudit\shared\repository\FindingRepository.class
+com\repoaudit\shared\entity\Scan.class
+com\repoaudit\shared\enums\Severity.class
+com\repoaudit\shared\repository\UserRepository.class
+com\repoaudit\shared\enums\ScanStatus.class
+com\repoaudit\shared\repository\ScanRepository.class
+com\repoaudit\shared\entity\Repository.class
+com\repoaudit\shared\entity\User.class
+com\repoaudit\shared\repository\ScannerExecutionRepository.class
+com\repoaudit\shared\entity\ScannerExecution.class
+com\repoaudit\shared\enums\FindingCategory.class
+com\repoaudit\shared\util\FindingFingerprintGenerator.class
+com\repoaudit\shared\ScannerProperties.class
+com\repoaudit\shared\entity\Finding.class
